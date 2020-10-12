@@ -1,5 +1,9 @@
-Welcome to the Crowdin Android SDK wiki!
+Welcome to the **Crowdin Android SDK** wiki!
 
-Table of Contents:
+This wiki provides more detailed information on certain topics related to the Crowdin Android SDK.
+
+To request adding new information please create an Issue with the `documentation` Label.
+
+### Table of Contents:
 
 - [Working with multiple modules](https://github.com/crowdin/mobile-sdk-android/wiki/Working-with-multiple-modules)
