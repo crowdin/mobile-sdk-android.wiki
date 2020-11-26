@@ -1,1 +1,85 @@
-`// TODO`
+Crowdin SDK Controls - UI widget for easy access to the main features of the Crowdin SDK. The component can be drag-and-dropped to any position of a device's screen, and it has two states: collapsed (simple icon) and expanded. The expanded state provides the following action buttons:
+
+- Log In/Out: launch authorization flow or clear user authorization data on logout.
+- Real-time preview Enable/Disable: open/close connection that is required to work with Crowdin editor.
+- Capture screenshots: capture a screenshot of the current screen with all tags and upload it to Crowdin.
+- Reload Translations:
+    - Real-Time-Preview ON: it will fetch the latest translations from Crowdin and apply changes to UI.
+    
+    - Real-Time-Preview OFF: it will fetch the content from distribution (it won't update UI instantly. Translations will be updated on the next application load or Activity change).
+
+Initialization:
+Add this line to your base Activity onCreate method:
+
+   <details>
+   <summary>Kotlin</summary>
+ 
+   ```kotlin
+   override fun onCreate(savedInstanceState: Bundle?) {
+       super.onCreate(savedInstanceState)
+       initCrowdinControl(this)
+   }
+   ```
+   </details>
+   
+   <details>
+   <summary>Java</summary>
+ 
+   ```java
+   @Override
+   protected void onCreate(Bundle savedInstanceState) {
+       super.onCreate(savedInstanceState);
+       CrowdinControlUtil.initCrowdinControl(this);
+   }
+   ```
+   </details>
+   
+Call `destroy` method to hide the control component. Also, you can do it by clicking on the close image button.
+
+   <details>
+   <summary>Kotlin</summary>
+ 
+   ```kotlin
+   override fun onDestroy() {
+       super.onCreate(savedInstanceState)
+       destroyCrowdinControl(this)
+   }
+   ```
+   </details>
+
+   <details>
+   <summary>Java</summary>
+ 
+   ```java
+   @Override
+   protected void onDestroy() {
+       super.onDestroy();
+       CrowdinControlUtil.destroyCrowdinControl(this);
+   }
+   ```
+   </details>
+
+Starting from Android M - `Display over other apps` permission is required. You will be redirected to settings automatically. To handle result properly, please add the next lines to your Activity class:
+   
+   <details>
+   <summary>Kotlin</summary>
+ 
+   ```kotlin
+   override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        onActivityResult(this, requestCode)
+   }
+   ```
+   </details>
+
+   <details>
+   <summary>Java</summary>
+
+   ```java
+   @Override
+   protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+       super.onActivityResult(requestCode, resultCode, data);
+       CrowdinControlUtil.onActivityResult(this, requestCode);
+   }
+   ```
+   </details>
