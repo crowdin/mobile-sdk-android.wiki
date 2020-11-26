@@ -4,7 +4,7 @@ This wiki provides more detailed information on certain topics related to the Cr
 
 To request adding new information please create an Issue with the `documentation` Label.
 
-### Table of Contents:
+### Table of Contents
 
 - [Working with multiple modules](https://github.com/crowdin/mobile-sdk-android/wiki/Working-with-multiple-modules)
 - [Example project](https://github.com/crowdin/mobile-sdk-android/wiki/Example-Project)
