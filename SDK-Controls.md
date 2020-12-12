@@ -1,4 +1,10 @@
-Crowdin SDK Controls - UI widget for easy access to the main features of the Crowdin SDK. The component can be drag-and-dropped to any position of a device's screen, and it has two states: collapsed (simple icon) and expanded. The expanded state provides the following action buttons:
+Crowdin SDK Controls - UI widget for easy access to the main features of the Crowdin SDK. The component can be drag-and-dropped to any position of a device's screen, and it has two states: 
+
+collapsed (simple icon)     |  expanded
+:-------------------------:|:-------------------------:
+<img src="https://github.com/crowdin/mobile-sdk-android/blob/4e64d8e8b47179d07bb98f78f4af4e5c406ed6c4/screenshots/crowdin_controls_collapsed.png" width="250" height="500" />  |  <img src="https://github.com/crowdin/mobile-sdk-android/blob/4e64d8e8b47179d07bb98f78f4af4e5c406ed6c4/screenshots/crowdin_controls_expanded.png" width="250" height="500" />
+
+The expanded state provides the following action buttons:
 
 - Log In/Out: launch authorization flow or clear user authorization data on logout.
 - Real-time preview Enable/Disable: open/close connection that is required to work with Crowdin editor.
