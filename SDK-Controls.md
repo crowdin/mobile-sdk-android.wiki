@@ -1,3 +1,5 @@
+### Description
+
 Crowdin SDK Controls - UI widget for easy access to the main features of the Crowdin SDK. The component can be drag-and-dropped to any position of a device's screen, and it has two states: 
 
 collapsed (simple icon)     |  expanded
@@ -14,7 +16,30 @@ The expanded state provides the following action buttons:
     
     - Real-Time-Preview OFF: it will fetch the content from distribution (it won't update UI instantly. Translations will be updated on the next application load or Activity change).
 
-Initialization:
+
+### Installation
+
+Add it in your root build.gradle at the end of repositories:
+
+```gradle
+allprojects {
+    repositories {
+        ...
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
+
+Add the dependency:
+
+```gradle
+dependencies {
+    implementation 'com.github.crowdin.mobile-sdk-android:controls:1.4.1'
+}
+```
+
+### Initialization
+
 Add this line to your base Activity onCreate method:
 
    <details>
