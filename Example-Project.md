@@ -1,6 +1,6 @@
 # Crowdin Example
 
-Crowdin Example is a simple todo app designed to illustrate how you can use Crowdin SDK features with a real Android app. This app's primary purpose is to show the Crowdin SDK integration process in action and test the possibilities it provides.
+Crowdin [Android SDK Example](https://github.com/crowdin/mobile-sdk-android/tree/master/example) is a simple todo app designed to illustrate how you can use Crowdin SDK features with a real Android app. This app's primary purpose is to show the Crowdin SDK integration process in action and test the possibilities it provides.
 
 ## App Overview
 
