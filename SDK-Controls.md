@@ -114,3 +114,6 @@ Starting from Android M - `Display over other apps` permission is required. You 
    }
    ```
    </details>
+
+### Notes
+1. Starting from Android M - Display over other apps permission is required. You will be redirected to settings automatically.
