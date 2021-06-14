@@ -34,7 +34,7 @@ Add the dependency:
 
 ```gradle
 dependencies {
-    implementation 'com.github.crowdin.mobile-sdk-android:controls:1.4.1'
+    implementation 'com.github.crowdin.mobile-sdk-android:controls:1.4.3'
 }
 ```
 
