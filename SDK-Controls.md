@@ -117,3 +117,5 @@ Starting from Android M - `Display over other apps` permission is required. You 
 
 ### Notes
 1. Starting from Android M - Display over other apps permission is required. You will be redirected to settings automatically.
+
+<img src="https://github.com/crowdin/mobile-sdk-android/blob/docs/screenshots/sdk_controls_display_over_other_apps.png?raw=true" width="250" height="500" />  |  <img src="https://github.com/crowdin/mobile-sdk-android/blob/docs/screenshots/sdk_controls_allow_display_over_apps.png?raw=true" width="250" height="500" />
