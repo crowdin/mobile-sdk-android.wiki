@@ -9,3 +9,4 @@ To request adding new information please create an Issue with the `documentation
 - [Example project](https://github.com/crowdin/mobile-sdk-android/wiki/Example-Project)
 - [SDK Controls](https://github.com/crowdin/mobile-sdk-android/wiki/SDK-Controls)
 - [Working with multiple modules](https://github.com/crowdin/mobile-sdk-android/wiki/Working-with-multiple-modules)
+- [Multiple Flavor apps localization](https://github.com/crowdin/mobile-sdk-android/wiki/Multiple-Flavor-apps-localization)
